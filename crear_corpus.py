@@ -6,6 +6,7 @@ Antes de entregar, verifica/actualiza cada respuesta contra el sitio oficial.
 import csv, os
 
 R = {
+"inicio_ciclo": "El ciclo escolar de la UPQ, 1°,4°,7° y 10° cuatrimestre inician la primer semana de Septiembre. 2°, 5° y 8° cuatrimestre inician la primer semana de Enero. 3°, 6° y 9° cuatrimestre inician la primer semana de Mayo. Para fechas exactas consulta el calendario oficial en https://www.upq.mx",
 "ubicacion": "La Universidad Politécnica de Querétaro (UPQ) se encuentra en Carretera Estatal 420 s/n, Colonia El Rosario, C.P. 76240, en el municipio de El Marqués, Querétaro.",
 "contacto": "Puedes comunicarte al conmutador de la UPQ: (442) 101 9000. Más datos de contacto por área en el sitio oficial: https://www.upq.mx",
 "oferta_educativa": "La UPQ ofrece ingenierías, licenciaturas y maestrías. Entre sus programas se encuentran Ingeniería Mecatrónica, Ingeniería en Sistemas Computacionales, Ingeniería en Tecnología Automotriz y la Licenciatura en Negocios Internacionales. Consulta la oferta vigente en https://www.upq.mx",
@@ -138,6 +139,17 @@ Q = {
 "¿Cuánto dura la carrera de tecnología automotriz?","¿Cuántos periodos tiene el plan de estudios?","¿En cuántos años termino la ingeniería?","¿Cuánto duran los estudios en la UPQ?",
 "¿Cuántos cuatrimestres tiene la licenciatura?","¿Cuánto dura el programa de estudios?","¿Cuánto tiempo dura el TSU antes de la ingeniería?","duración de la universidad",
 ],
+"inicio_ciclo": [
+"¿Cuándo inicia el ciclo escolar?","¿Cuándo comienzan las clases?",
+"¿Cuándo empieza el semestre?","¿Cuándo inicia el cuatrimestre?",
+"¿Cuándo es el inicio de clases?","inicio de ciclo escolar upq",
+"¿Cuándo es el primer día de clases?","¿Cuándo inicia el periodo escolar?","¿Cuándo empieza el ciclo académico?",
+"¿Cuándo inicia el periodo de clases?","¿Cuándo es el inicio del semestre?",
+"¿Cuándo inicia el periodo de estudios?","¿Cuándo es el inicio del cuatrimestre?",
+"inicio de clases upq","¿Cuándo empieza el periodo escolar?",
+"¿Cuándo inicia el ciclo académico?","¿Cuándo es el inicio del periodo escolar?",
+"¿Cuándo inicia el semestre académico?","¿Cuándo es el inicio del periodo de estudios?",
+"inicio de cuatrimestre upq","¿Cuándo empieza el ciclo escolar?"],
 }
 
 os.makedirs("data", exist_ok=True)

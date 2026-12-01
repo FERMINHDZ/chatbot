@@ -1,5 +1,5 @@
 ,cv_f1_macro,test_f1_macro,test_f1_weighted,test_acc
-Regresión Logística,0.8056,0.8899,0.889,0.8902
-SVM lineal (calibrado),0.8078,0.8741,0.8725,0.878
-Naive Bayes,0.7456,0.8132,0.8145,0.8171
-"KNN (k=3, coseno)",0.6833,0.7293,0.729,0.7317
+Regresión Logística,0.8281,0.8363,0.8342,0.8372
+SVM lineal (calibrado),0.8309,0.8526,0.8513,0.8488
+Naive Bayes,0.7534,0.7673,0.7655,0.7674
+"KNN (k=3, coseno)",0.6808,0.6883,0.6856,0.6744

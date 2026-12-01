@@ -1,5 +1,5 @@
 {
- "umbral": 0.55,
+ "umbral": 0.5,
  "modelo": "SVM lineal (calibrado)",
  "respuestas": {
   "ubicacion": "La Universidad Politécnica de Querétaro (UPQ) se encuentra en Carretera Estatal 420 s/n, Colonia El Rosario, C.P. 76240, en el municipio de El Marqués, Querétaro.",
@@ -18,6 +18,7 @@
   "saludo": "¡Hola! Soy el asistente virtual de información oficial de la UPQ. Pregúntame por ubicación, carreras, admisión, becas, trámites o contacto.",
   "despedida": "¡Hasta luego! Si tienes más dudas sobre la UPQ, aquí estaré.",
   "agradecimiento": "¡De nada! ¿Hay algo más de la UPQ en lo que pueda ayudarte?",
-  "duracion_carreras": "La ingeniería en la UPQ dura 3 años y 4 meses (10 cuatrimestres). Más información en https://www.upq.mx"
+  "duracion_carreras": "La ingeniería en la UPQ dura 3 años y 4 meses (10 cuatrimestres). Más información en https://www.upq.mx",
+  "inicio_ciclo": "El ciclo escolar de la UPQ, 1°,4°,7° y 10° cuatrimestre inician la primer semana de Septiembre. 2°, 5° y 8° cuatrimestre inician la primer semana de Enero. 3°, 6° y 9° cuatrimestre inician la primer semana de Mayo. Para fechas exactas consulta el calendario oficial en https://www.upq.mx"
  }
 }
