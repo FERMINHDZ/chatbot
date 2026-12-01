@@ -1,0 +1,23 @@
+{
+ "umbral": 0.55,
+ "modelo": "SVM lineal (calibrado)",
+ "respuestas": {
+  "ubicacion": "La Universidad Politécnica de Querétaro (UPQ) se encuentra en Carretera Estatal 420 s/n, Colonia El Rosario, C.P. 76240, en el municipio de El Marqués, Querétaro.",
+  "contacto": "Puedes comunicarte al conmutador de la UPQ: (442) 101 9000. Más datos de contacto por área en el sitio oficial: https://www.upq.mx",
+  "oferta_educativa": "La UPQ ofrece ingenierías, licenciaturas y maestrías. Entre sus programas se encuentran Ingeniería Mecatrónica, Ingeniería en Sistemas Computacionales, Ingeniería en Tecnología Automotriz y la Licenciatura en Negocios Internacionales. Consulta la oferta vigente en https://www.upq.mx",
+  "ingenierias": "La UPQ cuenta con cinco ingenierías; entre ellas Ingeniería Mecatrónica, Ingeniería en Sistemas Computacionales e Ingeniería en Tecnología Automotriz. Revisa el listado completo y los planes de estudio en https://www.upq.mx",
+  "licenciaturas": "La UPQ imparte licenciaturas, por ejemplo la Licenciatura en Negocios Internacionales. Consulta el listado completo y los planes de estudio vigentes en https://www.upq.mx",
+  "posgrados": "La UPQ ha ofrecido programas de maestría para egresados y profesionistas. Consulta qué posgrados están abiertos, sus requisitos y fechas en https://www.upq.mx",
+  "admision": "El proceso de admisión se publica mediante una convocatoria oficial con fechas, requisitos, registro y resultados. Consúltala en https://www.upq.mx o llama al (442) 101 9000.",
+  "becas": "La UPQ ofrece becas de excelencia y de manutención. Más información en https://www.upq.mx",
+  "tramites_escolares": "Los trámites escolares (inscripción, reinscripción, constancias, credencial, kárdex y similares) se atienden en el área de servicios escolares. Revisa los requisitos y fechas vigentes en https://www.upq.mx o llama al (442) 101 9000.",
+  "vinculacion_industria": "La UPQ tiene fuerte vinculación con la industria, en especial la automotriz y aeroespacial: cuenta con alianzas con el Clúster Automotriz de Querétaro, el Aeroclúster de Querétaro y el Vórtice IT Clúster, y con empresas como Autoliv, ZF, Huawei y Brose. Para prácticas, estadías o bolsa de trabajo pregunta en el área de vinculación.",
+  "historia_upq": "La UPQ es una universidad pública del estado de Querétaro, conocida como la \"universidad automotriz\" por su relación con ese sector. En 2022 cumplió 16 años de formar profesionales y a esa fecha tenía 4,705 egresados.",
+  "pase_directo": "En julio de 2026 la UPQ firmó un convenio de pase directo con la Universidad Tecnológica de Corregidora y la Universidad Politécnica de Santa Rosa Jáuregui, para que aspirantes sin lugar por capacidad puedan continuar su formación en esas instituciones sin repetir el proceso. Pide los detalles en https://www.upq.mx",
+  "titulacion_egresados": "Para titulación, la UPQ realiza ceremonias periódicas; en agosto de 2026 tituló a 838 egresados (486 de ingenierías y 352 de licenciaturas). Consulta los requisitos y opciones de titulación vigentes en https://www.upq.mx",
+  "saludo": "¡Hola! Soy el asistente virtual de información oficial de la UPQ. Pregúntame por ubicación, carreras, admisión, becas, trámites o contacto.",
+  "despedida": "¡Hasta luego! Si tienes más dudas sobre la UPQ, aquí estaré.",
+  "agradecimiento": "¡De nada! ¿Hay algo más de la UPQ en lo que pueda ayudarte?",
+  "duracion_carreras": "La ingeniería en la UPQ dura 3 años y 4 meses (10 cuatrimestres). Más información en https://www.upq.mx"
+ }
+}
